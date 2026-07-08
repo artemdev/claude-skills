@@ -1,0 +1,20 @@
+{
+  "name": "create-pr",
+  "description": "Open a GitHub pull request for the current branch, formatted to your team's PR convention. Infers that convention from your recent PRs on first run. Jira integration is optional. Requires the gh CLI, plus jira in Jira mode.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Artem Zymovets"
+  },
+  "homepage": "https://github.com/artemdev/claude-skills/tree/main/plugins/create-pr",
+  "repository": "https://github.com/artemdev/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "pull-request",
+    "pr",
+    "gh-cli",
+    "jira",
+    "claude-code",
+    "skill"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "claude-skills",
+  "version": "1.0.0",
+  "description": "Amazing plugins to simplify developer daily workflows",
+  "owner": {
+    "name": "Artem Zymovets"
+  },
+  "plugins": [
+    {
+      "name": "create-pr",
+      "description": "Open a GitHub pull request for the current branch, formatted to your team's PR convention. Infers that convention from your recent PRs on first run. Optionally derives a Jira key from the branch name and pulls priority, labels and summary from Jira. Requires the gh CLI, plus jira in Jira mode.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Artem Zymovets"
+      },
+      "source": "./plugins/create-pr",
+      "category": "workflow"
+    },
+    {
+      "name": "create-jira",
+      "description": "Turn a rough description into a clean, team-style Jira issue: drafts it, shows you the draft, and files it only after you approve. Infers your team's issue convention from issues you've filed, and reads your project key and issue types from jira-cli. Requires the jira CLI.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Artem Zymovets"
+      },
+      "source": "./plugins/create-jira",
+      "category": "workflow"
+    }
+  ]
+}

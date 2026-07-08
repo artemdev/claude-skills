@@ -1,0 +1,19 @@
+{
+  "name": "create-jira",
+  "description": "Turn a rough description into a clean, team-style Jira issue: drafts it, shows you the draft, and files it only after you approve. Infers your team's issue convention from issues you've filed. Requires the jira CLI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Artem Zymovets"
+  },
+  "homepage": "https://github.com/artemdev/claude-skills/tree/main/plugins/create-jira",
+  "repository": "https://github.com/artemdev/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "jira",
+    "issue-tracker",
+    "ticket",
+    "jira-cli",
+    "claude-code",
+    "skill"
+  ]
+}
