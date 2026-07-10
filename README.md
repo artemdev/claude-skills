@@ -11,10 +11,6 @@ tracked and reviewed.
 | [create-pr](plugins/create-pr) | Open a GitHub pull request for the current branch, formatted to your team's PR convention | **Skill:** `/create-pr:create-pr` - Samples your recent merged PRs to learn the convention, pulls Jira details from the branch's issue key, drafts the PR, and opens it after you approve |
 | [create-jira](plugins/create-jira) | Turn a rough description into a clean, team-style Jira issue | **Skill:** `/create-jira:create-jira` - Reads your project's real issue types from jira-cli, learns the convention from issues you've filed, drafts the issue, and files it after you approve |
 
-Both skills set `disable-model-invocation: true`. Claude cannot open a pull request
-or file a ticket on its own — you invoke the command, review the draft, and
-approve.
-
 ## Installation
 
 Add the marketplace once, then install whichever plugins you want:
