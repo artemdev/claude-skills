@@ -2,7 +2,6 @@
 name: create-jira
 description: Turn a rough description into a clean, team-style Jira issue. Drafts it, shows you the draft, and files it only after you approve. Reads your project key and its real issue types from jira-cli.
 argument-hint: "<rough description of the issue>"
-disable-model-invocation: true
 allowed-tools: Bash(jira issue create:*), Bash(jira issue list:*), Bash(jira issue view:*)
 ---
 
