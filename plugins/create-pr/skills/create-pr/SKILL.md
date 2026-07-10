@@ -2,7 +2,6 @@
 name: create-pr
 description: Open a GitHub pull request for the current branch, matching the style of your team's recent PRs. Pulls Jira details when the branch name carries an issue key. Assumes the work is already committed.
 argument-hint: "[base-branch]"
-disable-model-invocation: true
 allowed-tools: Bash(git branch:*), Bash(git status:*), Bash(git log:*), Bash(git push:*), Bash(gh repo view:*), Bash(gh pr view:*), Bash(gh pr list:*), Bash(gh pr create:*), Bash(jira issue view:*)
 ---
 
