@@ -39,6 +39,38 @@ claude plugin install create-jira@claude-skills
 **Restart Claude Code after installing anything** — skills are discovered at
 startup.
 
+### Staying up to date
+
+Plugins install from a cached copy of this marketplace, so a new release doesn't
+reach you automatically. To pull the latest by hand:
+
+```
+/plugin marketplace update claude-skills
+/plugin update create-pr@claude-skills
+/plugin update create-jira@claude-skills
+/reload-plugins
+```
+
+To skip that each time, opt into auto-update in your own
+`~/.claude/settings.json`. On startup Claude Code then refreshes this
+marketplace and updates its installed plugins for you:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "claude-skills": {
+      "source": { "source": "github", "repo": "artemdev/claude-skills" },
+      "autoUpdate": true
+    }
+  }
+}
+```
+
+Auto-update is a per-user setting — it lives in your local config, not in this
+marketplace, so each person opts in for themselves. Either way, updates only land
+when a plugin's `version` is bumped, so a restart picks up whatever the latest
+published version is.
+
 See each plugin's README for its requirements, usage, and troubleshooting.
 
 ## Contributing
